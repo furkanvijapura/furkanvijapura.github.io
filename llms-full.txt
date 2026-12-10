@@ -1,0 +1,841 @@
+# Furkan Vijapura: Complete Developer Documentation
+
+> Furkan Vijapura is a Senior Full-Stack Mobile & AI Developer based in India (GMT+5:30). 9+ years shipping 38+ mobile apps in native Swift and Flutter, spanning App Store and Google Play releases, 4 enterprise systems, and internal-use MVPs built mostly for teams in the US and Europe. Owns the full stack: app, backend, AI integration, and store release.
+
+Every developer document and case study from https://furkanvijapura.github.io/ in one file. The same content is split across the files linked from https://furkanvijapura.github.io/llms.txt. Last updated: 8 Dec 2026.
+
+## Furkan Vijapura: Developer Profile
+
+> Senior Full-Stack Mobile & AI Developer. iOS, Android & Flutter · Backends · AI Integration.
+
+Source: https://furkanvijapura.github.io/ · Last updated: 8 Dec 2026 · Generated from the same data as the website.
+
+### Summary
+
+Furkan Vijapura is a Senior Full-Stack Mobile & AI Developer based in India (GMT+5:30). 9+ years shipping 38+ mobile apps in native Swift and Flutter, spanning App Store and Google Play releases, 4 enterprise systems, and internal-use MVPs built mostly for teams in the US and Europe. Owns the full stack: app, backend, AI integration, and store release.
+
+In Furkan’s own words, from the portfolio:
+
+> I'm a senior full-stack mobile and AI developer based in India, with 38+ apps shipped over nine years in native Swift and Flutter. My live apps include two real estate cameras with automatic AI photo enhancement, a battle rap studio, and a quit-vaping app used by hundreds of thousands of people.
+
+### At a glance
+
+- **Current position:** Senior Mobile Developer at Wve Labs, since July 2021
+- **Experience:** 9+ years of professional mobile development, since February 2017
+- **Live apps:** 15 in total: 14 on the App Store, 9 on Google Play, 7 with an engineering case study
+- **Platforms:** iOS, iPadOS, watchOS, and Android
+- **Core stack:** Swift, SwiftUI, UIKit, Flutter, Dart, Kotlin
+- **Covers:** From-scratch builds, native iOS and Android integrations, CI/CD, and App Store Optimization
+- **Location:** India (GMT+5:30), working with remote teams
+- **Open to:** Select remote consulting engagements and architecture reviews
+
+### Education
+
+- MCA, Computer Software Engineering, Suresh Gyan Vihar University · 2020–2022
+- Master of Mobile Application Development, Ganpat University · 2016–2018 · Grade A
+- Bachelor of Computer Applications, Grow More Group of Institutions · 2013–2016
+- Higher Secondary Education, Adarsh Higher & Secondary School · 2001–2012
+
+### Certifications
+
+- Claude Code in Action, Anthropic · Mar 2026 ([certificate](https://verify.skilljar.com/c/drdn6xrquvjv))
+- SwiftUI, Udemy · Jan 2025 ([certificate](https://www.udemy.com/certificate/UC-a972e8e8-6d37-4e20-a22b-dcb0df2c5d48/))
+- iOS App Store & In-App Purchases, Coursera · Jun 2021 ([certificate](https://coursera.org/share/8bd770c4c09a892f848415d131d49694))
+- Programming in Swift 5, Coursera · Jun 2021 ([certificate](https://coursera.org/share/eb1835900309c04097ab6c3e8e1361b0))
+- Flutter & Dart, Udemy · Nov 2020 ([certificate](https://www.udemy.com/certificate/UC-58a99672-a873-4d0d-b266-895cb5039bb6/))
+- Swift and Xcode Development, Udemy · Jun 2020 ([certificate](https://www.udemy.com/certificate/UC-0a068419-691e-43e9-8b9c-9b46d90a813d/))
+- Google Digital Unlocked, Google ([certificate](https://drive.google.com/file/d/0BwOz3owcAb4WYnctd1pmRnZHc2M/view?usp=sharing&resourcekey=0-79iJnemvBjQ93CJ6JqxhPA))
+- IICT Certification, International Institute for Consulting and Training
+
+### Contact
+
+- Email: furkanvijapura@gmail.com
+- LinkedIn: https://www.linkedin.com/in/furkanvijapura
+- GitHub: https://github.com/furkanvijapura
+- Portfolio: https://furkanvijapura.github.io/
+- Resume (PDF): https://furkanvijapura.github.io/furkan-vijapura-resume.pdf
+- Medium: https://medium.com/@furkan.vijapura
+- DEV: https://dev.to/furkanvijapura
+- Stack Overflow: https://stackoverflow.com/users/8247434/furkan-vijapura
+- Twitter/X: https://twitter.com/furkanvijapura
+
+### Related documents
+
+- [Professional experience](https://furkanvijapura.github.io/developer/experience.md)
+- [Engineering capabilities](https://furkanvijapura.github.io/developer/engineering-capabilities.md)
+- [Technology stack](https://furkanvijapura.github.io/developer/technology-stack.md)
+- [Projects](https://furkanvijapura.github.io/developer/projects.md)
+
+## Furkan Vijapura: Professional Experience
+
+> 9+ years of professional mobile development, since February 2017. Newest role first.
+
+Source: https://furkanvijapura.github.io/ · Last updated: 8 Dec 2026 · Generated from the same data as the website.
+
+Employment history only. Each role lists what was built there, as stated on the portfolio. For the apps themselves, with store links, see the [projects document](https://furkanvijapura.github.io/developer/projects.md).
+
+### Senior Mobile Developer, Wve Labs
+
+Jul 2021 – Present · 5 yrs 6 mos · India · Hybrid · Current role
+
+Senior developer on 24+ client apps across consumer and enterprise products: native iOS, Flutter for iOS and Android, native platform integrations, backends, and AI features.
+
+- Shipped **Avenu: The Real Estate Camera**, a native SwiftUI app for agents and property sellers: built a custom AVFoundation camera with Smart HDR capture, Wide and Detail lenses, and a live Core Motion level guide, with every photo uploading the moment it is taken for automatic enhancement.
+- Shipped **The Daily Pour**, formerly Bottle Raiders: an AI-driven spirits review app that scans bottle labels and barcodes, covered by Forbes and Brewbound.
+- Shipped **Ovvy**, an AI-powered real estate photography platform: engineered a custom native camera module for lag-free zoom and lens switching, plus a ProRAW processing pipeline that made photo turnaround much faster.
+- Shipped **Puff Count: Quit Vaping Now**, a vaping cessation app used by hundreds of thousands with daily, weekly, and monthly progress tracking.
+- Shipped **Famewurk**, a battle rap app on iOS and Android: a custom audio engine that keeps the beat in time with the camera to the millisecond, on-device vocal and beat mixing with FFmpeg, and live battle updates while fans vote.
+- Built **Noize** from the first commit: a white noise app on iOS and Android with a Live Activity, widgets, Siri and Action Button actions, an App Clip, and its own share site, analytics, and store listings.
+- Shipped **The NotME App**, an identity-verified consent logging tool built for dating safety.
+
+### iOS & Flutter Developer, Ciright Enterprise Pvt. Ltd.
+
+May 2020 – Jun 2021 · 1 yr 2 mos · India · Hybrid
+
+An enterprise productivity suite carried from prototype through App Store release.
+
+- Built **Enterprise Note**, a cross-device note-sync app with sharing and personal knowledge management features.
+- Built **Ciright Works**, a task and project tracker with document, audio, and media storage for teams.
+- Built **Line Items**, a record-keeping tool for sales and bidding teams tracking equipment and projects.
+
+### iOS & Flutter Developer, WeblineIndia
+
+Sep 2019 – May 2020 · 9 mos · India · On-site
+
+Client apps across health, travel, and lifestyle categories.
+
+- Contributed as iOS developer, as part of the team, on **DSD App**, an iPad tool dentists use to design and simulate smiles and share treatment plans with patients and labs.
+- Built **Patient-Tracker Plus**, an iPad app clinicians use to log patient vitals and medication history.
+- Built **Fast Tract Diet**, a gut health tracker for logging meals and symptoms.
+- Built **Quotes Corner**, a categorized quote-sharing app.
+
+### iOS Developer, Discus Business Solutions
+
+Jul 2017 – Aug 2019 · 2 yrs 2 mos · India · On-site
+
+First professional role: sales and document management tooling for enterprise clients.
+
+- Built **Odin Live Plus**, a downstream supply chain app combining CRM, sales force automation, and inventory tracking.
+- Built **Greenbox DMS**, a secure platform for document collaboration and management.
+
+### iOS Developer (Training), AGILE Infoways Pvt. Ltd
+
+Feb 2017 – Jul 2017 · 6 mos · India
+
+Entry into professional iOS development.
+
+## Furkan Vijapura: Engineering Capabilities
+
+> From-scratch builds, native iOS and Android integrations, CI/CD, and App Store Optimization.
+
+Source: https://furkanvijapura.github.io/ · Last updated: 8 Dec 2026 · Generated from the same data as the website.
+
+### Services
+
+#### Native iOS App Development
+
+*Swift · SwiftUI · SwiftData*
+
+Native iOS apps carried from architecture through App Store release: UIKit and SwiftUI, offline storage, computer vision with ARKit and the Vision framework, and performance tuning.
+
+#### Flutter App Development for iOS & Android
+
+*Flutter · Dart*
+
+One codebase with a native feel on iOS and Android, proven across enterprise and consumer apps at three companies.
+
+#### AI Integration for Mobile Apps
+
+*Google Gemini · OpenAI · Claude · On-device LLMs*
+
+AI features built into the app itself: cloud models from Google Gemini, OpenAI, and Anthropic Claude, plus on-device models that work fully offline, across iOS, Android, and Flutter.
+
+#### Camera, Photo & Video Apps
+
+*AVFoundation · Core Motion · FFmpeg*
+
+Capture built from scratch instead of a stock picker: custom AVFoundation cameras with HDR capture, lens switching, and live leveling, plus beat-synced video recording with on-device audio mixing.
+
+#### Real-Time & Social Features
+
+*Socket.IO · Push notifications · Deep links*
+
+Apps that update while people watch: live presence, live voting, live session lists, community feeds, push notifications, and links that open the right screen.
+
+#### Native iOS & Android Integrations
+
+*WidgetKit · ActivityKit · App Intents · App Clips · Android widgets*
+
+The parts of an app that live outside the app. On iOS: home screen widgets, Live Activities on the Lock Screen and Dynamic Island, Siri, Shortcuts and Action Button actions, and App Clips that run without a download. On Android: resizable widgets, a Quick Settings tile, app shortcuts, and App Links.
+
+#### Payments & Subscriptions
+
+*RevenueCat · Stripe · Square · Braintree*
+
+Subscriptions and in-app payments wired into shipped apps, such as RevenueCat subscriptions in Unity and Square card payments in Five Star Sitters.
+
+#### Wearables & Device Integration
+
+*Garmin ConnectIQ · Strava · watchOS*
+
+Connecting phones to the devices people actually wear: Garmin watch pairing and device management on native iOS through the ConnectIQ SDK, plus linking accounts to fitness services like Strava.
+
+#### Serverless Backends, CI/CD & Release Engineering
+
+*Firebase · AWS Amplify · GitHub Actions · Fastlane*
+
+Serverless backends, crash reporting, analytics, and CI/CD pipelines that build and ship releases, so shipping stops being manual.
+
+#### App Store Optimization & Store Listings
+
+*App Store Connect · Google Play Console*
+
+Store pages written to be found and to pass review: app names, subtitles, keywords, descriptions, screenshots, privacy answers, and review notes for the App Store and Google Play.
+
+### Industries shipped in
+
+Named from the categories of the published apps.
+
+Spirits & drinks, Real estate, Music & creator video, Health & wellness, Sleep & focus, Dating & personal safety, Collectibles, Sports & fantasy, Childcare, Education & training, Dental & medical, Enterprise productivity
+
+### Common questions
+
+Answered in the first person, as on the portfolio.
+
+#### What do you specialize in?
+
+Full-stack mobile and AI development. Native iOS apps with Swift and SwiftUI, cross-platform iOS and Android apps with Flutter, the backends on Firebase and AWS that power them, and AI features built on Google Gemini, OpenAI, Anthropic Claude, and on-device models.
+
+#### How much experience do you have?
+
+Over nine years of professional mobile development since February 2017, shipping 38+ apps — including 4 enterprise systems and several internal-use MVPs, alongside apps published on the App Store and Google Play — across five companies in India. Most of that work has been built for clients in the US and Europe, with 3 apps made for Asia-only markets. I've been Senior Mobile Developer at Wve Labs since July 2021, where I've worked across 24+ client apps.
+
+#### What kinds of mobile apps can you build?
+
+The live apps on this page cover camera and photo apps (Avenu, Ovvy), video and audio apps (Famewurk, Noize), dating and personal safety apps (Unity, The NotME App), health and wellness apps (Puff Count, InHealer, Fast Tract Diet), education and community apps (TCCAC App), booking and payments (Five Star Sitters), collectibles and sports (CardWhale, Worldie Draft Futbol), and medical tools on iPad (DSD App). Each one is checkable on its own store listing.
+
+#### What apps have you shipped?
+
+15 apps are live: 14 on the App Store and 9 on Google Play. They include Avenu (a real estate camera), The Daily Pour (formerly Bottle Raiders, an AI spirits review app), Ovvy (an AI real estate photography platform), Puff Count: Quit Vaping Now, The NotME App, Famewurk (a battle rap app), Noize (a white noise app), Unity (a dating app), CardWhale (a trading card tracker), InHealer (panic support), Worldie Draft Futbol (fantasy soccer), Five Star Sitters (on-call babysitting), and the TCCAC App for Tribal early learning professionals. Earlier work includes Fast Tract Diet, a gut-health tracker, DSD App, an iPad smile-design tool for dentists built as part of the team, and Ciright's Enterprise Note and Ciright Works.
+
+#### Do you build AI features into mobile apps?
+
+Yes. Apps I've shipped include AI label and barcode scanning in The Daily Pour and automatic photo enhancement in Ovvy and Avenu. I integrate cloud models from Google Gemini, OpenAI, and Anthropic Claude, and on-device models that run fully offline.
+
+#### Do you build native iOS apps, Flutter apps, or both?
+
+Both. Avenu and Ovvy are native iOS apps written in Swift. Famewurk, Noize, and the TCCAC App are Flutter apps live on both the App Store and Google Play. Where Flutter needs native help, I write it: Noize has its own Swift widget, Live Activity, Siri, and App Clip targets, plus a Kotlin widget and Quick Settings tile on Android.
+
+#### Can you take an app from an empty project to the App Store?
+
+Yes. I built Noize from the first commit in 2022: the app, its native iOS and Android extensions, the share site, the analytics, and the store listings. On Avenu I built the iPhone app from an empty project to the App Store release: the architecture, a custom camera, the upload and listing flow, real-time updates, and the release builds.
+
+#### Do you handle App Store Optimization and store submissions?
+
+Yes. I prepare the store pages along with the app: names, subtitles, keywords, descriptions, screenshots, privacy answers, and the notes App Review needs, for both the App Store and Google Play.
+
+#### Do you set up CI/CD for mobile apps?
+
+Yes. I set up CI/CD with GitHub Actions, Fastlane, and Bitrise, so builds and store uploads stop depending on manual steps.
+
+#### Do you work with remote teams and clients abroad?
+
+Yes. I'm based in India (GMT+5:30) and have shipped apps for clients in the United States, including The Tribal Child Care Association of California and Five Star Sitters in Las Vegas.
+
+#### Are you available for freelance or consulting work?
+
+I'm full-time at Wve Labs and open to select remote consulting engagements and architecture reviews. Reach out by email or LinkedIn.
+
+#### How can a recruiter or hiring manager reach you?
+
+Email furkanvijapura@gmail.com or message me on LinkedIn at linkedin.com/in/furkanvijapura. A PDF resume is available to download from this site.
+
+## Furkan Vijapura: Technology Stack
+
+> Technologies separated by how strongly each is evidenced, so familiarity is never read as production experience.
+
+Source: https://furkanvijapura.github.io/ · Last updated: 8 Dec 2026 · Generated from the same data as the website.
+
+### Hands-on technical expertise
+
+Both groups below are used on shipped, production apps.
+
+#### Core: the platforms everything ships on
+
+Swift, SwiftUI, UIKit, Objective-C, Flutter, Dart
+
+#### Working: shipped with regularly
+
+GetX, Dio, Dio Interceptors, Firebase, REST APIs, Cloud Functions, Crashlytics, Android, Kotlin, watchOS, iPadOS, SwiftData, AVFoundation, Core Motion, WidgetKit, Live Activities, App Intents, App Clips, Riverpod, Clean Architecture, Repository Pattern, FFmpeg, CI/CD, App Store Optimization, Garmin ConnectIQ, Strava API, ARKit / Vision, Node.js / Express, MongoDB, PostgreSQL, AWS Amplify, AWS S3, Socket.IO, RevenueCat, Stripe, Google Maps, Mapbox, Fastlane, GitHub Actions
+
+### Familiar technologies
+
+#### Exploring: in real use, still going deeper
+
+Hugging Face, Ollama, On-device LLMs, Redis, Docker, MCP, Cloudflare Workers, Claude Code, CLI tooling
+
+These are in use, but the portfolio does not present them as established production expertise.
+
+### Tools and services
+
+What the work is built, connected, planned, and handed off with. A name here means it is used, not that it is a specialism.
+
+- **Languages and platforms:** Swift, Flutter, Dart, Kotlin, TypeScript, Node.js, Android, Objective-C
+- **Third-party services and SDKs:** Firebase, PostgreSQL, RevenueCat, Stripe, AWS Amplify, Redis, MongoDB, Socket.IO, Garmin ConnectIQ, Strava, Mapbox, Google Maps, Lottie, JWT, Braintree, Facebook
+- **AI model providers and runtimes:** Claude API, OpenAI, Google Gemini, Ollama, Hugging Face
+- **Build, test, and release:** Claude Code, MCP, Antigravity, Xcode, VS Code, GitHub Actions, Fastlane, Bitrise, App Distribution, Postman, Sentry, Docker, Android Studio, Astro
+- **Planning and tracking:** Linear, Jira, Notion, Asana, Confluence, Trello
+- **Design handoff:** Figma, Sketch, Adobe XD
+
+### By platform
+
+#### Native iOS
+
+Swift, SwiftUI, UIKit, Objective-C, SwiftData, AVFoundation, Core Motion, WidgetKit, Live Activities, App Intents, App Clips, ARKit / Vision, watchOS, iPadOS, Garmin ConnectIQ
+
+Evidenced in: [Avenu: The Real Estate Camera](https://furkanvijapura.github.io/work/avenu.md), [Ovvy: Real Estate Camera](https://furkanvijapura.github.io/work/ovvy.md), [Puff Count: Quit Vaping Now](https://furkanvijapura.github.io/work/puff-count.md), [The NotME App](https://furkanvijapura.github.io/work/the-notme-app.md), [Noize - Isolate Your Senses](https://furkanvijapura.github.io/work/noize.md)
+
+#### Flutter for iOS and Android
+
+Flutter, Dart, Riverpod, GetX, Dio, Dio Interceptors, Clean Architecture, Repository Pattern, FFmpeg
+
+Evidenced in: [The Daily Pour](https://furkanvijapura.github.io/work/the-daily-pour.md), [The NotME App](https://furkanvijapura.github.io/work/the-notme-app.md), [Famewurk: Hip Hop Presents](https://furkanvijapura.github.io/work/famewurk.md), [Noize - Isolate Your Senses](https://furkanvijapura.github.io/work/noize.md)
+
+#### Native Android integration
+
+Android, Kotlin
+
+Evidenced in: [Noize - Isolate Your Senses](https://furkanvijapura.github.io/work/noize.md)
+
+### AI
+
+AI features built into the app itself: cloud models from Google Gemini, OpenAI, and Anthropic Claude, plus on-device models that work fully offline, across iOS, Android, and Flutter.
+
+- **AI features in shipped apps:** Avenu: The Real Estate Camera, The Daily Pour, Ovvy: Real Estate Camera
+- **Named on the portfolio, with no specific shipped app tied to each:** Claude API, OpenAI, Google Gemini
+- **Exploring:** Hugging Face, Ollama, On-device LLMs, MCP, Claude Code
+- **Personal projects:** Developer Profile MCP Server
+
+## Furkan Vijapura: Projects
+
+> 15 published apps, 7 with an engineering case study.
+
+Source: https://furkanvijapura.github.io/ · Last updated: 8 Dec 2026 · Generated from the same data as the website.
+
+### Published projects
+
+Every app below is live and can be checked on its own store listing: 14 on the App Store and 9 on Google Play.
+
+#### Avenu: The Real Estate Camera
+
+*Photo & Video · iOS*
+
+A real estate camera for agents and property sellers. A guided four-step listing flow, a custom camera with a live level guide and Wide and Detail lenses, Smart HDR capture, and automatic enhancement that returns listing-ready photos. Built natively in SwiftUI on AVFoundation.
+
+[App Store](https://apps.apple.com/us/app/avenu-the-real-estate-camera/id6803916712) · [Case study](https://furkanvijapura.github.io/work/avenu.md)
+
+#### The Daily Pour
+
+*Food & Drink · iOS and Android*
+
+Formerly Bottle Raiders. An AI-powered spirits review app that scans bottle labels and barcodes to surface aggregated ratings, covered by Forbes and Brewbound.
+
+[App Store](https://apps.apple.com/us/app/the-daily-pour/id6502606142) · [Google Play](https://play.google.com/store/apps/details?id=com.bottleraiders) · [Case study](https://furkanvijapura.github.io/work/the-daily-pour.md)
+
+#### Ovvy: Real Estate Camera
+
+*Photo & Video · iOS*
+
+An AI camera platform that turns a smartphone into a real estate photography tool: a custom native camera module for lag-free zoom, a ProRAW pipeline for faster processing, virtual twilight rendering, and an asynchronous AWS media pipeline behind the scenes.
+
+[App Store](https://apps.apple.com/us/app/ovvy-real-estate-camera/id6447063745) · [Case study](https://furkanvijapura.github.io/work/ovvy.md)
+
+#### Puff Count: Quit Vaping Now
+
+*Lifestyle · iOS*
+
+A puff-tracking app with custom quit plans, used by hundreds of thousands according to its own App Store listing, with daily, weekly, and monthly progress visualization and shared quit goals.
+
+[App Store](https://apps.apple.com/us/app/puff-count-quit-vaping-now/id1488580640) · [Case study](https://furkanvijapura.github.io/work/puff-count.md)
+
+#### The NotME App
+
+*Lifestyle · iOS and Android*
+
+An enthusiastic consent verification app built on ID-verified profiles, per-meeting QR pairing, and securely stored consent records.
+
+[App Store](https://apps.apple.com/us/app/the-notme-app/id6745784550) · [Google Play](https://play.google.com/store/apps/details?id=com.thenotme.app) · [Case study](https://furkanvijapura.github.io/work/the-notme-app.md)
+
+#### Famewurk: Hip Hop Presents
+
+*Music · iOS and Android*
+
+A battle rap app. Challenge a rapper, record a video verse over a producer's beat, and let fans vote the winner. Beat-synced recording, on-device vocal and beat mixing with FFmpeg, live battle updates over Socket.IO, a leaderboard, and shareable battle cards with QR codes.
+
+[App Store](https://apps.apple.com/us/app/famewurk-hip-hop-presents/id6670555316) · [Google Play](https://play.google.com/store/apps/details?id=com.famewurk.app) · [Case study](https://furkanvijapura.github.io/work/famewurk.md)
+
+#### Noize - Isolate Your Senses
+
+*Health & Fitness · iOS and Android*
+
+A white noise app for sleep and focus, built from the first commit. Sounds across 10 categories, a three-sound mixer, and a sleep timer, with a Live Activity, Dynamic Island, widgets, Siri and Action Button actions, and an App Clip on iOS, plus widgets and a Quick Settings tile on Android.
+
+[App Store](https://apps.apple.com/us/app/noize-isolate-your-senses/id6443955019) · [Google Play](https://play.google.com/store/apps/details?id=com.wve.whiteNoice) · [Website](https://noize.wvelabs.com/) · [Case study](https://furkanvijapura.github.io/work/noize.md)
+
+#### Unity: The Better Dating App
+
+*Social Networking · iOS*
+
+A dating app built around real places and live activity instead of endless swiping. Real-time presence over Socket.IO, map-based discovery with clustered pins, and subscriptions handled through RevenueCat.
+
+[App Store](https://apps.apple.com/us/app/unity-the-better-dating-app/id6698861488)
+
+#### CardWhale: Collect, Track, Grow
+
+*Reference · iOS and Android*
+
+A trading card collection tracker for Pokémon, Magic, and sealed product. Catalogue cards with the camera, see what a collection is worth, and follow how it changes over time.
+
+[App Store](https://apps.apple.com/us/app/cardwhale-collect-track-grow/id6757435852) · [Google Play](https://play.google.com/store/apps/details?id=app.cardwhale.live)
+
+#### InHealer
+
+*Health & Fitness · iOS and Android*
+
+A self-guided app for managing panic symptoms, built with a clinical psychology practice. Guided audio exercises, reminders, and progress tracking to help people stay in control.
+
+[App Store](https://apps.apple.com/us/app/inhealer/id6447936654) · [Google Play](https://play.google.com/store/apps/details?id=com.dooroowa)
+
+#### Worldie Draft Futbol
+
+*Sports · Android*
+
+A fantasy soccer draft game built around international tournaments. Players draft real national teams, compete with friends, and score points as the real matches play out.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.worldiedraftfutbol)
+
+#### Five Star Sitters
+
+*Lifestyle · iOS*
+
+An on-call babysitting app for Las Vegas families. Parents set up a family profile and book a vetted, background-checked sitter, with in-app payment through Square and address lookup through Google Places.
+
+[App Store](https://apps.apple.com/us/app/five-star-sitters/id1449806107)
+
+#### TCCAC App
+
+*Education · iOS and Android*
+
+The Tribal Child Care Association of California app for Tribal early learning professionals. Professional development tracking, training sessions and events, a resource library, and a community feed, with live session updates over Socket.IO.
+
+[App Store](https://apps.apple.com/us/app/tccac-app/id6757437898) · [Google Play](https://play.google.com/store/apps/details?id=app.tribalchildcareca.org)
+
+#### DSD App
+
+*Medical · iOS*
+
+An iPad app dentists use to design and simulate smiles, take precise measurements, and share treatment plans with patients and dental labs, built as part of the team.
+
+[App Store](https://apps.apple.com/us/app/dsd-app/id6476902245)
+
+#### Fast Tract Diet
+
+*Health & Fitness · iOS and Android*
+
+A gut-health tracker built around the Fast Tract Diet's FP scoring system: log meals and symptoms, and look up symptom potential across 800+ foods and drinks.
+
+[App Store](https://apps.apple.com/us/app/fast-tract-diet/id1062915865) · [Google Play](https://play.google.com/store/apps/details?id=com.selfhealthpublishing.fasttractdiet)
+
+### Case studies
+
+Engineering write-ups, each with the role, the constraints, the stack, and the problems solved.
+
+- [Avenu: The Real Estate Camera](https://furkanvijapura.github.io/work/avenu.md): A native SwiftUI real estate camera for iPhone, with a custom AVFoundation capture stack and automatic AI photo enhancement.
+- [The Daily Pour](https://furkanvijapura.github.io/work/the-daily-pour.md): An AI-powered spirits review app for iOS and Android that identifies bottles by barcode and label.
+- [Ovvy: Real Estate Camera](https://furkanvijapura.github.io/work/ovvy.md): An AI real estate photography platform for iPhone, with offline-first capture and an asynchronous AWS processing pipeline.
+- [Puff Count: Quit Vaping Now](https://furkanvijapura.github.io/work/puff-count.md): A quit-vaping app for iPhone with custom quit plans and progress tracking, scaled past 10,000 active users.
+- [The NotME App](https://furkanvijapura.github.io/work/the-notme-app.md): A consent verification app for iOS and Android, built on private preference matching and identity-backed records.
+- [Famewurk: Hip Hop Presents](https://furkanvijapura.github.io/work/famewurk.md): A battle rap platform for iOS and Android, with an in-app recording studio, millisecond beat sync, and live fan voting.
+- [Noize - Isolate Your Senses](https://furkanvijapura.github.io/work/noize.md): A white noise and sleep sounds app for iOS and Android, built from scratch with Live Activities, widgets, Siri, and an App Clip.
+
+### Personal and experimental projects
+
+Work outside client projects. These are not store-listed apps and are kept apart from the published projects above.
+
+#### Developer Profile MCP Server
+
+*TypeScript, MCP, Cloudflare Workers, Agent Skills, Astro*
+
+A read-only Model Context Protocol server that lets AI assistants query this portfolio: nine tools, Markdown resources, prompts, and five Agent Skills, all generated from the same data as the site. Stateless on Cloudflare Workers, with Origin validation and rate limiting. Built with Claude Code.
+
+[Documentation](https://furkanvijapura.github.io/mcp/) · Live endpoint: https://furkan-vijapura-mcp.furkanvijapura.workers.dev/mcp
+
+The portfolio also says: "I also build smaller side projects in Flutter, Node.js, and Vue/Nuxt outside of client work." It lists no others individually. Public repositories are at https://github.com/furkanvijapura.
+
+## Case study: Avenu: The Real Estate Camera
+
+> A native SwiftUI real estate camera for iPhone, with a custom AVFoundation capture stack and automatic AI photo enhancement.
+
+Canonical page: https://furkanvijapura.github.io/work/avenu · [App Store](https://apps.apple.com/us/app/avenu-the-real-estate-camera/id6803916712)
+
+**Role:** iOS Developer · Built and shipped the iPhone app
+
+### Key constraints
+
+- The people holding the phone are agents and sellers, not photographers, so the camera has to keep every shot level and well exposed on its own
+- Property photos are large, high-quality files, and a listing full of them still has to scroll smoothly while saved photos keep full quality
+- Enhancement happens on a server after the shoot, so every listing has to reach a clear finish even when the pipeline is slow or a single photo fails
+- Every photo has to come back exactly once: bright, complete, and in its place
+
+### Tech stack
+
+Swift, SwiftUI, AVFoundation, Core Motion, ImageIO, Alamofire, Socket.IO
+
+### The write-up
+
+Written in the first person by Furkan Vijapura.
+
+Avenu is an iPhone app that lets real estate agents and property sellers photograph a home, submit a listing, and get back polished, professionally enhanced photos. The product has three parts: the iPhone app, the server behind it, and the automated photo enhancement pipeline. I built the iPhone app, a native SwiftUI app for iOS 18 and later.
+
+#### Key Features
+
+**Guided listing creation.** A four-step flow takes someone from property details to photos, review, and submission, so nothing gets missed. Every listing can be edited later, and the same form handles both creating and editing.
+
+**A built-in pro camera.** The camera is custom, built on AVFoundation instead of the stock picker. A live level guide driven by Core Motion keeps every shot straight, with a gentle haptic when the phone snaps to level. Wide and Detail lenses capture whole rooms and the small finishing touches, and the lens options come from the device's own hardware, never from a hard-coded model list.
+
+**Smart HDR capture.** Every shot uses the iPhone's own Smart HDR, balancing bright windows and darker corners in one photo. Pictures come out clean and natural, ready for enhancement.
+
+**Automatic AI enhancement.** Each photo uploads the moment it is taken. Once a listing is submitted, every photo is corrected for lighting, color, and exposure with no editing skills needed, and the app updates live when the enhanced photos are ready.
+
+**Instant before and after.** Touch and hold any enhanced photo to see the original, with a gentle vibration as it switches. It is the quickest way to see the difference.
+
+**Albums ready to share.** One tap saves every photo into its own album for that property, which keeps the camera roll tidy. Individual photos can be shared straight from the app.
+
+#### Engineering Challenges & Solutions
+
+##### Dark and missing photos
+
+The iPhone can store several exposures of one scene inside a single photo file. Some of these came back from enhancement too dark, and a few went missing. The system was taught to read these files properly, pick the right exposures, and keep the originals intact. Photos now return bright and complete, and the app previews the correctly exposed frame.
+
+##### Photos showing up twice
+
+Some finished listings showed the same enhanced photo more than once. On a property listing, where first impressions count, a repeated image looks careless. Every upload and every finished photo now carries its own unique tag, and the system checks for repeats at each step, so each photo appears exactly once and in place.
+
+##### Listings stuck on processing
+
+If the editing pipeline was slow, or a single photo failed, a listing could sit on "processing" with no answer and no way forward. An automatic check now finds stalled listings on a regular schedule and gets them moving again, so every listing reaches a clear finish even when something goes wrong.
+
+##### Smooth scrolling at full quality
+
+Property photos are large files. Scrolling through a listing full of them made the app stutter, and in some cases it closed mid-scroll. The app now prepares each photo at exactly the size shown on screen and never downloads the same image twice. Scrolling stays smooth, and saving or sharing still uses the original full-quality file.
+
+##### A camera that got stuck
+
+Leaving the app mid-shoot and coming back could leave the camera on a loading screen, and if another app was using the camera it waited forever. The camera now gets ready before it opens and resumes from one shared session instead of restarting from scratch. When something does block it, a clear retry message replaces the silent wait.
+
+#### Results
+
+Avenu launched on the App Store in November 2026. Its listing promises MLS-ready photos in minutes instead of days, with no professional camera equipment needed.
+
+## Case study: Famewurk: Hip Hop Presents
+
+> A battle rap platform for iOS and Android, with an in-app recording studio, millisecond beat sync, and live fan voting.
+
+Canonical page: https://furkanvijapura.github.io/work/famewurk · [App Store](https://apps.apple.com/us/app/famewurk-hip-hop-presents/id6670555316) · [Google Play](https://play.google.com/store/apps/details?id=com.famewurk.app)
+
+**Role:** Flutter Developer · Built and shipped the iOS and Android apps
+
+### Key constraints
+
+- Phones don't start the camera and the music at the same moment, and even a small gap puts a rapper's words off the beat
+- Rappers record in bedrooms, cars, and on the street, but the result still has to sound clean next to a mastered beat
+- A shared battle has to look right, and stay scannable, on apps that crop the image
+- Recording has to start as fast on the eighth retake as on the first, on every phone
+- A rapper who misses a challenge notification misses the battle, so alerts have to arrive every time
+
+### Tech stack
+
+Flutter, Dart, FFmpeg, Firebase, Socket.IO, Node.js, AWS
+
+### The write-up
+
+Written in the first person by Furkan Vijapura.
+
+Famewurk is a battle rap app. A rapper challenges an opponent, both record a video verse, and fans vote for the winner. I built the Flutter app, one codebase for iOS and Android. It talks to a Node.js backend and admin panel hosted on AWS, with Firebase for sign-in and push notifications and Socket.IO for live updates.
+
+#### Key Features
+
+**Challenge any rapper.** Pick an opponent, choose a battle style, and send the challenge. They can accept or decline before it expires, and both rappers see where the battle stands at every step.
+
+**Three battle styles.** Rap Battle puts both rappers on the same beat, Verse 4 Verse lets each pick their own, and Acapella is voice and mic alone. New styles can be added from the admin panel without updating the app.
+
+**A built-in recording studio.** Rappers record a video performance over the beat inside the app. Before posting, they set how loud their voice and the beat are, and the app mixes them into one clean video on the phone.
+
+**Fan voting.** Once both rappers have recorded, the battle goes live for everyone on Famewurk to watch and vote. When voting closes, the rapper with the most votes wins.
+
+**Rankings and levels.** Every win counts toward a rapper's level on the leaderboard. The ranking screen shows who is on top and who is climbing.
+
+**Beats from real producers.** Producers on the platform supply the beats. A Producer tab shows each one with links to their social channels.
+
+**The Gym.** A practice mode for warming up. Rappers can record takes on any style and beat without sending a challenge or posting anything.
+
+**Shareable battle cards.** Any battle can become a designed card with a QR code, ready to post on Instagram or send in a chat. Fans scan it and land straight on the battle to vote.
+
+**Live updates.** Votes, accepted challenges, and results appear the moment they happen, with no refreshing. Push notifications tell rappers when someone challenges them or a battle ends.
+
+**Safety and support.** Every rapper agrees to the platform rules before a first battle, and any battle can be reported. A Help & Support page lets people report safety concerns or contact the team directly.
+
+#### Engineering Challenges & Solutions
+
+##### Keeping the beat in time with the rapper
+
+Phones don't start the camera and the music at exactly the same moment. Even a small gap made uploaded battles sound off, with words landing slightly before or after the beat. The fix was a custom native beat player that reports exactly when the beat was first heard, alongside the time the camera captured its first frame. When the rapper plays the beat out loud, the app also listens for it in the recording and lines everything up to the millisecond. If the timing can't be trusted, the app asks for a new take instead of posting a bad one.
+
+##### Making phone recordings sound like a studio
+
+Early battles sounded like someone filming a speaker: quiet vocals, a muddy beat, and plenty of background noise. Every take is now mixed with a clean copy of the beat through FFmpeg on the device, and the rapper's voice is brought up to a consistent level automatically. A noise gate quietens the room between lines, and a limiter stops loud moments from distorting. Rappers keep the final say with two simple volume sliders.
+
+##### Battles that look good wherever they are shared
+
+The first share cards had their QR codes cut off on Instagram, which zooms posts to fill the screen and crops the edges. The card was redesigned in a tall format that fits a phone screen, with the QR code kept inside a safe area that never gets cropped. It still scans easily with a profile picture on top.
+
+##### Smooth recording on every phone
+
+Two phone-specific problems showed up in testing. On some iPhones the picture trailed the sound. On some Android phones each re-record started a little later than the last, so after a few retakes rappers were losing the first seconds of their verse. Both were fixed at the source. On iPhone the sound now follows the picture's timing, and on Android the cause was how the camera was being shut down between takes. Retakes now start as quickly the eighth time as the first.
+
+##### Notifications that always arrive
+
+On Android, notifications that arrived while the app was open never appeared, so rappers missed new challenges and battle results unless the app was closed. The published build was removing the notification icon to save space. Keeping it fixed the problem, and alerts now appear every time.
+
+#### Results
+
+Famewurk is live on the App Store and Google Play, with its App Store release in November 2026. It is free, with no in-app purchases and no ads.
+
+The project's published case study reports 12,400+ battles within 24 hours, 99.8% crash-free sessions, and a 4.3x increase in rappers.
+
+## Case study: Noize - Isolate Your Senses
+
+> A white noise and sleep sounds app for iOS and Android, built from scratch with Live Activities, widgets, Siri, and an App Clip.
+
+Canonical page: https://furkanvijapura.github.io/work/noize · [App Store](https://apps.apple.com/us/app/noize-isolate-your-senses/id6443955019) · [Google Play](https://play.google.com/store/apps/details?id=com.wve.whiteNoice) · [Website](https://noize.wvelabs.com/)
+
+**Role:** iOS & Flutter Developer · Built from the first commit, on iOS and Android
+
+### Key constraints
+
+- Sound has to keep playing for hours with the phone locked, on both iOS and Android
+- The useful controls live outside the app: the Lock Screen, the Dynamic Island, widgets, Siri, and the Action Button
+- Trying a shared sound should take one tap, with no full app download first
+- No ads and no account, so the app grows through sharing and its store pages
+
+### Tech stack
+
+Flutter, Dart, Riverpod, SwiftUI, WidgetKit, ActivityKit, App Intents, Kotlin, Firebase, AWS CloudFront
+
+### The write-up
+
+Written in the first person by Furkan Vijapura.
+
+Noize is a white noise app for sleep, focus, and calm: sounds across 10 categories, a mixer, and a sleep timer, free with no ads and no account. I built it from the first commit in 2022. That covers the Flutter app, the native Swift and Kotlin pieces around it, the share site, the analytics, and the store listings.
+
+#### Key Features
+
+**Sounds and a mixer.** Rain, wind, fan, forest, white noise, and more. Layer up to three sounds, set each one's volume, and save the mix for another night.
+
+**A sleep timer that pauses with you.** Choose from 5 minutes to 2 hours. The timer stops the sound when time is up, and holds its place whenever playback is paused.
+
+**Lock Screen and Dynamic Island.** On iPhone, a Live Activity shows what is playing and how much time is left, on the Lock Screen, in StandBy, and in the Dynamic Island, with a pause button that works without opening the app.
+
+**Siri and the Action Button.** "Play Rain in NOIZE" starts a sound hands-free. The same action can sit on the Action Button or in the Shortcuts app.
+
+**Widgets on both platforms.** Home screen widgets in four sizes on iOS, iPadOS, and Android open a saved mix or any category in one tap. Android also gets a Quick Settings tile, and a long press on the app icon offers the last three sounds.
+
+**Share a sound.** Any sound can be sent as a link or a QR code. On iPhone a friend can press play straight away through an App Clip, with no download.
+
+**Works offline.** Each sound is saved to the device after its first play, so later plays and mixes need no connection.
+
+**Built for everyone.** Screen reader labels on every control, text up to 200%, a Reduce Motion switch, and contrast checks, all enforced by tests. The layout adapts across iPhone and iPad, Split View included.
+
+#### Engineering Challenges & Solutions
+
+##### Sound that stopped after 90 seconds on Android
+
+Release builds on Android went quiet after about a minute and a half in the background. The build's resource shrinking was deleting the notification icons that background audio looks up by name. With no media notification to show, Android froze the app. A keep rule now protects those icons, so the notification shows and the sound keeps going.
+
+##### A sleep timer that works while the phone sleeps
+
+A countdown that only ticks while the app is awake drifts as soon as the phone locks. The timer stores the actual time it should end instead of counting down, so it still fires correctly when the phone is locked or the app is suspended. Pausing holds the remaining time, and the Live Activity ring stops draining with it.
+
+##### An App Clip small enough to open from a QR code
+
+An App Clip opened from a link or QR code has to stay under 15 MB, which rules out shipping the Flutter app in it. The clip is written in native SwiftUI and comes to 4.3 MB. It downloads the sound first and then loops it from disk, so play starts in about a second and loops never touch the network.
+
+##### Siri and the Action Button without a second player
+
+The app's audio lives in the Flutter side, which only exists once the app has a window. A second native player for Siri would have fought with it. Instead, a small bridge passes the request to the running app and waits until the Flutter side says it is ready, with no delays or timers. If Noize is already running, the sound starts in place and nothing opens.
+
+##### One link for every phone
+
+A shared sound has to do the right thing wherever it is opened. One web page handles it all. On Android it opens the app, or Google Play if the app is not installed. On iPhone it hands over to the App Clip. On a desktop it shows the sound with both store buttons.
+
+##### Knowing what helps people rest
+
+With no ads and no accounts, the app still needed a way to see what works. Anonymous analytics track one north star: people who listen for 15 minutes or more in a week. No advertising ID is collected, and the tracking can be turned off in Settings.
+
+#### Results
+
+Noize has been on the App Store since November 2022 and is live on Google Play. Version 1.2.0, the current release, includes the App Clip, Siri and Action Button support, and the widgets.
+
+## Case study: Ovvy: Real Estate Camera
+
+> An AI real estate photography platform for iPhone, with offline-first capture and an asynchronous AWS processing pipeline.
+
+Canonical page: https://furkanvijapura.github.io/work/ovvy · [App Store](https://apps.apple.com/us/app/ovvy-real-estate-camera/id6447063745)
+
+**Role:** iOS Developer · Built and shipped the app
+
+### Key constraints
+
+- The photographer isn't a photographer: most users are real estate agents, not professionals, so the camera itself has to handle exposure, leveling, and composition rather than relying on user skill
+- Connectivity in the field is unreliable: agents shoot inside properties with weak or no signal, so capturing and organizing photos can't depend on being online
+- Turnaround pressure: a listing loses momentum the longer it sits without real photos, so editing had to be fast without becoming rushed or low-quality
+- Capture has to feel instant even though the heavy processing (RAW enhancement, virtual staging, twilight effects) can't run in real time on-device
+
+### Tech stack
+
+Swift, AWS, ProRAW pipeline
+
+### The write-up
+
+Written in the first person by Furkan Vijapura.
+
+Ovvy turns an iPhone into a real estate listing-photo workflow. Snap photos with guided framing, sort and submit by room, and get back listing-ready photos, a shareable property page, and pre-written listing copy, usually within hours.
+
+#### The Challenge
+
+Most people holding the phone aren't photographers. The camera had to take over the parts a photographer would normally handle — exposure, leveling, composition — automatically. Agents also shoot inside properties, often with weak or no signal, so the app couldn't assume a live connection just to capture and organize a set of photos. Speed mattered on top of that: a listing loses momentum the longer it sits without real photos, so the gap between a Tuesday afternoon shoot and a live listing had to shrink to hours.
+
+#### Architecture & Key Decisions
+
+The app is offline-first. Photos are captured and organized locally no matter what the connection looks like, then uploaded in the background with automatic sync once a connection is available, so an agent never has to stop and babysit an upload bar before walking into the next room.
+
+Capture and processing also run on different clocks. A custom native camera module keeps zoom and lens switching lag-free, because someone walking a property can't wait on the interface to catch up. Everything slower happens later: RAW enhancement, virtual staging, and virtual twilight effects all run asynchronously through an AWS pipeline once the agent has moved on.
+
+That same pipeline does more than edit photos. It also generates a shareable property website and fills in listing descriptions and property data, turning a photo shoot straight into something publishable.
+
+#### Results
+
+The native camera work and the ProRAW pipeline made turnaround much faster. The app is live on the App Store, with editing typically delivered within hours, and is now used by over 2,000 active realtors according to its own site.
+
+## Case study: Puff Count: Quit Vaping Now
+
+> A quit-vaping app for iPhone with custom quit plans and progress tracking, scaled past 10,000 active users.
+
+Canonical page: https://furkanvijapura.github.io/work/puff-count · [App Store](https://apps.apple.com/us/app/puff-count-quit-vaping-now/id1488580640)
+
+**Role:** iOS Developer · Built and shipped the app
+
+### Key constraints
+
+- Charting: overlaying two related data series (a dual graph) on top of existing charting libraries wasn't supported cleanly out of the box
+- Scale: past 10,000+ active users, Firebase read/data-transfer costs grew large enough to threaten the app's unit economics
+
+### Tech stack
+
+Swift, Firebase, Figma
+
+### The write-up
+
+Written in the first person by Furkan Vijapura.
+
+Puff Count: Quit Vaping Now is a vaping-cessation app with custom quit plans and daily, weekly, and monthly progress tracking.
+
+#### The Challenge
+
+Two problems surfaced at different points in the app's life. Early on, the progress charts needed to plot two related data series together, and off-the-shelf charting libraries didn't support that combination cleanly. Later, once the app had grown past 10,000 active users, Firebase's per-read costs started eating into the app's economics — the kind of problem that only shows up once there's real scale to deal with.
+
+#### Architecture & Key Decisions
+
+The chart problem had a simple fix: two separate graphs, layered at adjusted opacities, stood in for a proper multi-series chart, without pulling in a heavier library to get there.
+
+The cost problem was fixed on the client. Changing how often and how much data got fetched and displayed cut Firebase's data-transfer costs by a large margin, without touching the backend at all. It's a smaller, cheaper change than a caching layer, and it came from asking what the client actually needed to request in the first place.
+
+#### Results
+
+The app hit 30,000 downloads in its first month and reached #1 in its App Store category for quit-vaping apps. It had already scaled past 10,000 active users by the time the Firebase optimization became necessary, which points to sustained use rather than a launch-week spike.
+
+## Case study: The Daily Pour
+
+> An AI-powered spirits review app for iOS and Android that identifies bottles by barcode and label.
+
+Canonical page: https://furkanvijapura.github.io/work/the-daily-pour · [App Store](https://apps.apple.com/us/app/the-daily-pour/id6502606142) · [Google Play](https://play.google.com/store/apps/details?id=com.bottleraiders)
+
+**Role:** iOS & Flutter Developer · Built and shipped the app
+
+### Key constraints
+
+- Inconsistent physical products: many bottles lacked clear labels or had mismatched shapes, making automated identification unreliable
+- Two systems of record: a WordPress backend and a Node.js/MongoDB backend had to stay in sync, including in real time
+- Guest access: browsing needed to work without forcing signup, without opening a security gap
+
+### Tech stack
+
+Flutter, Vue.js, Node.js, MongoDB, AWS, Figma
+
+### The write-up
+
+Written in the first person by Furkan Vijapura.
+
+The Daily Pour (formerly Bottle Raiders) is an AI-powered spirits review app that scans bottle labels and barcodes to surface aggregated ratings from expert and user reviews.
+
+#### The Challenge
+
+Two separate challenges shaped the build. Real bottles are messy: labels are often worn, missing, or oddly shaped, which made naive image matching unreliable on its own. The second challenge was structural. The product ran on two backends at once, a WordPress system and a Node.js/MongoDB system, and both had to agree on the same data quickly.
+
+#### Architecture & Key Decisions
+
+WordPress writes get pushed through a REST API to Node.js, which checks MongoDB and applies whatever updates are needed. One system stays the source of truth for a given change, so the two databases don't end up racing each other.
+
+For scanning, barcode recognition works alongside label-based AI matching. If a barcode alone isn't enough to identify a bottle, the label picks up the slack.
+
+Guest browsing needed to work without a signup wall, but writing a review or building a watchlist needed a real account. So anyone can browse and scan; only signed-in users can save.
+
+#### Results
+
+The app shipped on the App Store and Google Play. Forbes covered it, describing the ambition as building "the Vivino for premium spirits" — a specific, checkable line, not a generic compliment.
+
+## Case study: The NotME App
+
+> A consent verification app for iOS and Android, built on private preference matching and identity-backed records.
+
+Canonical page: https://furkanvijapura.github.io/work/the-notme-app · [App Store](https://apps.apple.com/us/app/the-notme-app/id6745784550) · [Google Play](https://play.google.com/store/apps/details?id=com.thenotme.app)
+
+**Role:** iOS & Flutter Developer · Built and shipped the app
+
+### Key constraints
+
+- Privacy of intent: nobody should have to risk revealing interest to someone who doesn't reciprocate — preferences have to stay private until both sides agree
+- Safety has to work in the moment: a way to withdraw consent mid-encounter needs to be immediate and unambiguous, not buried in a settings menu
+- Consent records are only meaningful if they're tied to a real, verified person, not an anonymous username
+
+### Tech stack
+
+Swift, Flutter
+
+### The write-up
+
+Written in the first person by Furkan Vijapura.
+
+The NotME App is a consent-verification tool for people who already know each other. Each person privately sets what they're open to, and the app only shows what both sides agree on.
+
+#### The Challenge
+
+Asking someone directly about consent carries real social risk, since a mismatch means an awkward rejection. The app needed a way for two people to express interest without either one having to see a no. It also had to hold up mid-encounter, since the whole point is physical safety, and a safety feature that only works in theory doesn't count for much in practice.
+
+#### Architecture & Key Decisions
+
+Preferences stay private until both sides opt into a shared "Rendezvous," at which point the app reveals the overlap and nothing else — the same trick mutual-match systems use elsewhere to keep rejections invisible. A safe word, "SEESAW," sits one tap away at all times instead of buried in settings, because a safety control has to be reachable in the moment it's needed, not three menus deep. Identity gets checked too: an age-verification mark plus a QR pairing at the actual meeting ties a consent record to a real person, not a username, and that record is kept securely for 12 months.
+
+#### Results
+
+The app is live on the App Store and Google Play. It occupies a narrow, safety-focused niche — structured, revocable, identity-backed consent — that most dating apps don't touch.

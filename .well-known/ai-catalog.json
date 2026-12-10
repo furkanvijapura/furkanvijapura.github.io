@@ -1,0 +1,10 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:furkanvijapura.github.io:mcp:developer-profile",
+      "type": "application/mcp-server-card+json",
+      "url": "https://furkan-vijapura-mcp.furkanvijapura.workers.dev/mcp/server-card"
+    }
+  ]
+}
