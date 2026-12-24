@@ -1,0 +1,71 @@
+# Furkan Vijapura
+
+> Furkan Vijapura is a Lead Mobile Engineer working remotely on GMT+5:30. 9+ years shipping 38+ mobile apps in native Swift and Flutter, spanning App Store and Google Play releases, 4 enterprise systems, and internal-use MVPs built mostly for teams in the US and Europe. Leads the mobile team and owns app, backend, LLM integration, n8n automation, and store release.
+
+Base URL: https://furkanvijapura.com/
+
+### Engineering specialization
+
+Lead Mobile Engineer: iOS, Android & Flutter · AI Integration & Automation. From-scratch builds, native iOS and Android integrations, CI/CD, and App Store Optimization.
+
+### Core technologies
+
+GenAI, n8n, Swift, SwiftUI, Flutter, Dart, UIKit, Objective-C. Platforms: iPhone, iPad, Apple Watch, and Mac, plus Android. The technology stack document separates hands-on expertise from technologies still being explored.
+
+### Professional experience
+
+9+ years of professional mobile development, since February 2017. Lead AI Mobile Engineer at Wve Labs since July 2026; Senior Mobile Developer from July 2023; joined as Mobile Developer in July 2021. Earlier: iOS & Flutter Developer at Ciright Enterprise Pvt. Ltd. (May 2020 – Jun 2021); iOS & Flutter Developer at WeblineIndia (Sep 2019 – May 2020); iOS Developer at Discus Business Solutions (Jul 2017 – Aug 2019); iOS Developer (Training) at AGILE Infoways Pvt. Ltd (Feb 2017 – Jul 2017).
+
+### Published work
+
+16 apps are live: 15 on the App Store and 10 on Google Play. 8 have an engineering case study.
+
+### Contact
+
+furkanvijapura@gmail.com · https://www.linkedin.com/in/furkanvijapura · https://github.com/furkanvijapura. Open to: remote full-time, part-time, or contract work: lead or senior mobile roles, app builds, and mobile team leadership, for companies and agencies. To hire: https://furkanvijapura.com/hire/
+
+## Developer documentation
+
+- [Developer profile](developer/profile.md): role, summary, at-a-glance facts, education, certifications, contact
+- [Professional experience](developer/experience.md): employment history with what was built in each role
+- [Engineering capabilities](developer/engineering-capabilities.md): services, industries, and answers to common hiring questions
+- [Technology stack](developer/technology-stack.md): hands-on expertise, familiar technologies, and tools, kept separate
+- [Projects](developer/projects.md): every published app with store links
+- [Everything in one file](llms-full.txt): all of the above plus every case study
+
+## Case studies
+
+- [Avenu: The Real Estate Camera](work/avenu.md): A native SwiftUI real estate camera for iPhone, with a custom AVFoundation capture stack and automatic AI photo enhancement.
+- [The Daily Pour](work/the-daily-pour.md): An AI-powered spirits review app for iOS and Android that identifies bottles by barcode and label.
+- [Ovvy: Real Estate Camera](work/ovvy.md): An AI real estate photography platform for iPhone, with offline-first capture and an asynchronous AWS processing pipeline.
+- [Puff Count: Quit Vaping Now](work/puff-count.md): A quit-vaping app for iPhone with custom quit plans and progress tracking, scaled past 10,000 active users.
+- [The NotME App](work/the-notme-app.md): A consent verification app for iOS and Android, built on private preference matching and identity-backed records.
+- [Famewurk: Hip Hop Presents](work/famewurk.md): A battle rap platform for iOS and Android, with an in-app recording studio, millisecond beat sync, and live fan voting.
+- [Noize - Isolate Your Senses](work/noize.md): A white noise and sleep sounds app for iOS and Android, built from scratch with Live Activities, widgets, Siri, and an App Clip.
+- [Worldie Draft Futbol](work/worldie-draft-futbol.md): A fantasy soccer draft app where friends draft national teams live and follow the tournament together.
+
+## MCP server
+
+The MCP server is live at https://furkan-vijapura-mcp.furkanvijapura.workers.dev/mcp (Streamable HTTP, no sign-in). It answers from the same data as these documents.
+
+- [MCP documentation](mcp/): connection instructions, tools, resources, and prompts
+- [MCP endpoint](https://furkan-vijapura-mcp.furkanvijapura.workers.dev/mcp): 10 read-only tools
+- [Server card](https://furkan-vijapura-mcp.furkanvijapura.workers.dev/mcp/server-card): machine-readable description of the server
+
+## Agent skills
+
+Instruction files in the Agent Skills format, for agents answering questions about this developer.
+
+- [developer-profile](skills/developer-profile/SKILL.md): Answer questions about Furkan Vijapura, a senior full-stack mobile and AI developer, using his published profile. Use when asked who he is, what he has built, where he has worked, whether he fits a role, or how to contact him, and when writing a summary, introduction, or candidate brief about him.
+- [ios-engineering](skills/ios-engineering/SKILL.md): Describe and assess Furkan Vijapura's native iOS engineering work in Swift, SwiftUI, and UIKit, including AVFoundation camera apps, Apple platform extensions, and App Store delivery. Use when a question is about his iOS experience, a specific iOS app he built, or whether his iOS background fits a role or project.
+- [flutter-engineering](skills/flutter-engineering/SKILL.md): Describe and assess Furkan Vijapura's Flutter and Dart work for iOS and Android, including state management, native Swift and Kotlin integration, and cross-platform architecture. Use when a question is about his Flutter experience, a Flutter app he built, or how he combines Flutter with native code.
+- [ai-product-engineering](skills/ai-product-engineering/SKILL.md): Describe Furkan Vijapura's AI product engineering accurately, keeping AI features in shipped apps apart from model providers he lists and tools he is exploring. Use when a question is about his AI, LLM, on-device model, or image-processing experience, or whether he fits an AI-focused mobile role.
+- [mobile-architecture](skills/mobile-architecture/SKILL.md): Describe Furkan Vijapura's approach to mobile app architecture, covering app structure, API and network layers, offline-first design, performance, third-party SDKs, and release management. Use when a question is about how he structures apps, how he solved a specific engineering problem, or whether he can own an app's architecture and delivery.
+- [Skills index](skills/): all skills with install instructions
+
+## Website
+
+- [Portfolio](https://furkanvijapura.com/): the full site
+- [Work with me](hire/): ways to hire him, how a project runs, and how to start
+- [Role fit checker](fit/): paste a job description to see which requirements shipped work covers
+- [Resume (PDF)](resume.pdf): the same facts as a two-page resume
