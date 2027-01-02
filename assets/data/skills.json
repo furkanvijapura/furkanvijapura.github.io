@@ -1,0 +1,163 @@
+{
+  "generatedAt": "2027-01-01T12:23:53.107Z",
+  "accounts": {
+    "furkanvijapura": {
+      "ownRepoCount": 9,
+      "forkedRepoCount": 90,
+      "exploring": [
+        {
+          "name": "build-your-own-x",
+          "description": "Master programming by recreating your favorite technologies from scratch.",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/build-your-own-x"
+        },
+        {
+          "name": "iOS",
+          "description": ":iphone: Home Assistant for Apple platforms",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/iOS"
+        },
+        {
+          "name": "site-www",
+          "description": "The source for the Dart website.",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/site-www"
+        },
+        {
+          "name": "Trail-Sense",
+          "description": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/Trail-Sense"
+        },
+        {
+          "name": "sentry-dart",
+          "description": "Sentry SDK for Dart and Flutter",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/sentry-dart"
+        },
+        {
+          "name": "pub-dev",
+          "description": "The pub.dev website",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/pub-dev"
+        },
+        {
+          "name": "flutter-geocoding",
+          "description": "A Geocoding plugin for Flutter",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/flutter-geocoding"
+        },
+        {
+          "name": "flutter_secure_storage",
+          "description": "A Flutter plugin for securely storing sensitive data using encrypted storage.",
+          "language": null,
+          "url": "https://github.com/furkanvijapura/flutter_secure_storage"
+        }
+      ]
+    },
+    "furkan-wve": {
+      "ownRepoCount": 1,
+      "forkedRepoCount": 17,
+      "exploring": [
+        {
+          "name": "packages",
+          "description": "A collection of useful packages maintained by the Flutter team",
+          "language": null,
+          "url": "https://github.com/furkan-wve/packages"
+        },
+        {
+          "name": "enchanted",
+          "description": "Enchanted is iOS and macOS app for chatting with private self hosted language models such as Llama2, Mistral or Vicuna using Ollama.",
+          "language": "Swift",
+          "url": "https://github.com/furkan-wve/enchanted"
+        },
+        {
+          "name": "Clean-Architecture-Swiftui-MVVM",
+          "description": "SwiftUI sample app using Clean Architecture. Examples of working with local and remote data, dependency injection, unit testing, and more.",
+          "language": null,
+          "url": "https://github.com/furkan-wve/Clean-Architecture-Swiftui-MVVM"
+        },
+        {
+          "name": "assets-for-api-docs",
+          "description": "Static assets for embedding into docs.flutter.io",
+          "language": null,
+          "url": "https://github.com/furkan-wve/assets-for-api-docs"
+        },
+        {
+          "name": "iOSDeviceSupport",
+          "description": "Xcode iPhoneOS (iOS) DeviceSupport files (6.0 - 16.5)",
+          "language": null,
+          "url": "https://github.com/furkan-wve/iOSDeviceSupport"
+        },
+        {
+          "name": "FlutGPT",
+          "description": "FlutGPT utilizes OpenAI's GPT-3 language model to generate text based on user inputs.",
+          "language": "Dart",
+          "url": "https://github.com/furkan-wve/FlutGPT"
+        },
+        {
+          "name": "BetterSegmentedControl",
+          "description": "An easy to use, customizable replacement for UISegmentedControl & UISwitch.",
+          "language": null,
+          "url": "https://github.com/furkan-wve/BetterSegmentedControl"
+        },
+        {
+          "name": "SwiftMessages",
+          "description": "A very flexible message bar for iOS written in Swift.",
+          "language": null,
+          "url": "https://github.com/furkan-wve/SwiftMessages"
+        }
+      ]
+    }
+  },
+  "topLanguages": [
+    {
+      "name": "Swift",
+      "bytes": 1201044
+    },
+    {
+      "name": "Python",
+      "bytes": 306574
+    },
+    {
+      "name": "Objective-C",
+      "bytes": 95829
+    },
+    {
+      "name": "Makefile",
+      "bytes": 80271
+    },
+    {
+      "name": "Dart",
+      "bytes": 36239
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 33138
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 16039
+    },
+    {
+      "name": "Shell",
+      "bytes": 12178
+    },
+    {
+      "name": "HTML",
+      "bytes": 9180
+    },
+    {
+      "name": "Ruby",
+      "bytes": 1981
+    },
+    {
+      "name": "C",
+      "bytes": 1680
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 401
+    }
+  ]
+}

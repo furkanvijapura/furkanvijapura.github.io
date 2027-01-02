@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "developer-profile",
+      "type": "skill-md",
+      "description": "Answer questions about Furkan Vijapura, a senior full-stack mobile and AI developer, using his published profile. Use when asked who he is, what he has built, where he has worked, whether he fits a role, or how to contact him, and when writing a summary, introduction, or candidate brief about him.",
+      "url": "https://furkanvijapura.com/skills/developer-profile/SKILL.md",
+      "digest": "sha256:73e7557bb099176017fdf68a4f21cde6fea89e6e4e47df721bfeec18f0b2e8be"
+    },
+    {
+      "name": "ios-engineering",
+      "type": "skill-md",
+      "description": "Describe and assess Furkan Vijapura's native iOS engineering work in Swift, SwiftUI, and UIKit, including AVFoundation camera apps, Apple platform extensions, and App Store delivery. Use when a question is about his iOS experience, a specific iOS app he built, or whether his iOS background fits a role or project.",
+      "url": "https://furkanvijapura.com/skills/ios-engineering/SKILL.md",
+      "digest": "sha256:1feb9acefc0a549884edc38878e92250e4465cec6d49717f6b1e2a69cd0d6057"
+    },
+    {
+      "name": "flutter-engineering",
+      "type": "skill-md",
+      "description": "Describe and assess Furkan Vijapura's Flutter and Dart work for iOS and Android, including state management, native Swift and Kotlin integration, and cross-platform architecture. Use when a question is about his Flutter experience, a Flutter app he built, or how he combines Flutter with native code.",
+      "url": "https://furkanvijapura.com/skills/flutter-engineering/SKILL.md",
+      "digest": "sha256:96cd1c9435a0e5a156bc16b8c8c3289b5c9ca2c35eb6d1bd224e9eb4925e29ce"
+    },
+    {
+      "name": "ai-product-engineering",
+      "type": "skill-md",
+      "description": "Describe Furkan Vijapura's AI product engineering accurately, keeping AI features in shipped apps apart from model providers he lists and tools he is exploring. Use when a question is about his AI, LLM, on-device model, or image-processing experience, or whether he fits an AI-focused mobile role.",
+      "url": "https://furkanvijapura.com/skills/ai-product-engineering/SKILL.md",
+      "digest": "sha256:9ea37f0cbaaa7168b96036668cdb5e3ed1b78545d0840476fb1f1721295af0c5"
+    },
+    {
+      "name": "mobile-architecture",
+      "type": "skill-md",
+      "description": "Describe Furkan Vijapura's approach to mobile app architecture, covering app structure, API and network layers, offline-first design, performance, third-party SDKs, and release management. Use when a question is about how he structures apps, how he solved a specific engineering problem, or whether he can own an app's architecture and delivery.",
+      "url": "https://furkanvijapura.com/skills/mobile-architecture/SKILL.md",
+      "digest": "sha256:820db781e695a729bb237871cc6e8464236f935a6b4905a0f891884250d5b845"
+    }
+  ]
+}

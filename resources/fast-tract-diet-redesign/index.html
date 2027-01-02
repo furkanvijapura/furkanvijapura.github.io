@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Redesign concept for the Fast Tract Diet app by Furkan Vijapura.">
+<title>Fast Tract Diet redesign concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root {
+	--mist: #EAF0EE;
+	--ink: #173A36;
+	--ink2: #4E6763;
+	--fennel: #2F7D6B;
+	--fennel-soft: #E1EEEA;
+	--line: #DCE5E2;
+	--low: #7FBF9A;
+	--mid: #E2B04A;
+	--high: #8A3F6F;
+	--surface: #FFFFFF;
+	--aura: conic-gradient(from 0deg, #7FBF9A, #6FB7D9, #B59AE6, #E7A6C4, #E2B04A, #7FBF9A);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+	background: var(--mist);
+	color: var(--ink);
+	font-family: "Bricolage Grotesque", system-ui, sans-serif;
+	font-size: 16px;
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+.page { max-width: 1720px; margin: 0 auto; padding: 56px 32px 64px; }
+
+/* Intro */
+.intro { max-width: 680px; margin-bottom: 52px; }
+.intro h1 {
+	font-size: clamp(38px, 5vw, 64px);
+	line-height: 1;
+	font-weight: 700;
+	letter-spacing: -0.025em;
+	font-variation-settings: "opsz" 96;
+}
+.intro p { margin-top: 18px; color: var(--ink2); font-size: 18px; max-width: 60ch; }
+.scale { display: flex; align-items: center; gap: 12px; margin-top: 26px; font-size: 14px; color: var(--ink2); }
+.scale .bar { width: 180px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, var(--low), var(--mid), var(--high)); }
+
+/* Screen row */
+.screens { display: flex; flex-wrap: wrap; gap: 48px 32px; }
+figure { width: 300px; }
+figcaption { margin-top: 20px; padding-right: 8px; }
+figcaption strong { display: block; font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
+figcaption span { display: block; margin-top: 4px; color: var(--ink2); font-size: 15px; line-height: 1.45; }
+
+/* Phone shell */
+.phone {
+	width: 300px; height: 630px; border-radius: 46px;
+	background: #1E2C2A; padding: 10px;
+	box-shadow: 0 40px 60px -36px rgba(23, 58, 54, .55), inset 0 0 0 2px #33433F;
+}
+.screen {
+	position: relative; width: 100%; height: 100%;
+	border-radius: 37px; background: var(--surface);
+	overflow: hidden; display: flex; flex-direction: column;
+}
+.island { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 88px; height: 26px; border-radius: 14px; background: #000; z-index: 5; }
+.status { display: flex; justify-content: space-between; padding: 14px 26px 4px; font-size: 12px; font-weight: 600; position: relative; z-index: 4; }
+.content { flex: 1; padding: 10px 18px 0; overflow: hidden; }
+.tabbar {
+	display: flex; justify-content: space-around;
+	padding: 9px 6px 20px; border-top: 1px solid var(--line);
+	font-size: 10.5px; color: var(--ink2); background: var(--surface);
+}
+.tabbar div { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.tabbar i { width: 18px; height: 18px; border-radius: 6px; border: 1.6px solid currentColor; display: block; }
+.tabbar .on { color: var(--fennel); font-weight: 600; }
+.tabbar .on i { background: var(--fennel); }
+
+/* Shared bits */
+.small { font-size: 12.5px; color: var(--ink2); }
+.h2 { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.lo { background: var(--low); } .md { background: var(--mid); } .hi { background: var(--high); }
+.btn {
+	display: block; width: 100%; text-align: center;
+	background: var(--fennel); color: #fff; border-radius: 14px;
+	padding: 12px; font-weight: 600; font-size: 14.5px;
+}
+.btn.quiet { background: var(--fennel-soft); color: var(--fennel); }
+
+/* Screen 1: Today */
+.ring-wrap { position: relative; width: 168px; height: 168px; margin: 14px auto 8px; }
+.ring-wrap svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.ring-center b { font-size: 40px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+.ring-center span { font-size: 12px; color: var(--ink2); margin-top: 4px; max-width: 96px; line-height: 1.3; }
+.meals { margin-top: 6px; }
+.meal { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.meal:last-child { border-bottom: 0; }
+.meal div { flex: 1; min-width: 0; }
+.meal b { display: block; font-size: 13.5px; font-weight: 600; }
+.meal small { display: block; font-size: 12px; color: var(--ink2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.meal em { font-style: normal; font-size: 13px; font-weight: 600; }
+.checkin { margin-top: 10px; background: var(--fennel-soft); border-radius: 18px; padding: 12px 14px; display: flex; align-items: center; gap: 10px; }
+.checkin p { flex: 1; font-size: 13px; font-weight: 500; line-height: 1.3; }
+.checkin span { background: var(--fennel); color: #fff; font-size: 12px; font-weight: 600; padding: 7px 11px; border-radius: 10px; }
+
+/* Screen 2: Scan */
+.scan { background: #16201F; color: #fff; }
+.scan .status { color: #fff; }
+.viewfinder { position: relative; margin: 14px 18px 0; height: 270px; border-radius: 28px; }
+.viewfinder::before {
+	content: ""; position: absolute; inset: -3px; border-radius: 31px;
+	background: var(--aura); filter: blur(10px); opacity: .85;
+	animation: spin 9s linear infinite;
+}
+.viewfinder::after { content: ""; position: absolute; inset: 0; border-radius: 28px; background: radial-gradient(circle at 50% 45%, #3B4A46, #222E2C 75%); }
+.plate {
+	position: absolute; z-index: 2; left: 50%; top: 50%; width: 200px; height: 200px;
+	transform: translate(-50%, -50%); border-radius: 50%;
+	background: radial-gradient(circle, #F4F6F5 58%, #DDE3E1 60%, #EEF2F0 70%);
+	box-shadow: 0 16px 30px rgba(0, 0, 0, .45);
+}
+.food { position: absolute; border-radius: 46% 54% 50% 50%; }
+.f-salmon { left: 34px; top: 46px; width: 72px; height: 52px; background: linear-gradient(135deg, #F09A7E, #D9725A); transform: rotate(-14deg); }
+.f-rice { left: 98px; top: 40px; width: 66px; height: 66px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #FBF7EC, #DCD3BC); box-shadow: inset 0 -4px 8px rgba(120, 100, 60, .25), 0 3px 6px rgba(0, 0, 0, .12); }
+.f-broc { left: 60px; top: 112px; width: 84px; height: 48px; background: radial-gradient(circle at 20% 40%, #6FAE5D 18px, transparent 19px), radial-gradient(circle at 50% 30%, #5E9B4F 20px, transparent 21px), radial-gradient(circle at 80% 45%, #6FAE5D 18px, transparent 19px); }
+.tag {
+	position: absolute; z-index: 3; display: flex; align-items: center; gap: 6px;
+	background: rgba(255, 255, 255, .94); color: var(--ink);
+	font-size: 11.5px; font-weight: 600; padding: 5px 9px 5px 7px; border-radius: 999px;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, .3);
+}
+.tag .dot { width: 8px; height: 8px; }
+.t1 { left: 4px; top: 54px; } .t2 { right: 2px; top: 30px; } .t3 { left: 40px; bottom: 30px; }
+.scan-label { text-align: center; font-size: 12.5px; color: #B9CBC6; margin: 12px 0 0; }
+.sheet { margin-top: auto; background: var(--surface); color: var(--ink); border-radius: 26px 26px 0 0; padding: 16px 18px 22px; }
+.sheet h3 { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+.item { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 13.5px; }
+.item .name { flex: 1; }
+.item small { color: var(--ink2); font-size: 12px; }
+.item b { font-weight: 600; width: 38px; text-align: right; }
+.total { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink2); border-top: 1px solid var(--line); padding: 8px 0 12px; }
+.total b { color: var(--ink); }
+
+/* Screen 3: Foods */
+.search { margin-top: 12px; border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+.search i { width: 13px; height: 13px; border: 2px solid var(--ink2); border-radius: 50%; display: block; }
+.search span { color: var(--ink); font-weight: 500; }
+.chips { display: flex; gap: 6px; margin: 12px 0 6px; flex-wrap: wrap; }
+.chip { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: var(--mist); color: var(--ink2); }
+.chip.on { background: var(--ink); color: #fff; }
+.food-row { padding: 11px 0; border-bottom: 1px solid var(--line); }
+.food-row .top { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; }
+.food-row .top b { font-weight: 600; }
+.food-row .top em { font-style: normal; font-weight: 600; font-size: 13.5px; }
+.food-row small { font-size: 12px; color: var(--ink2); }
+.meter { margin-top: 7px; height: 6px; border-radius: 3px; background: var(--mist); overflow: hidden; }
+.meter div { height: 100%; border-radius: 3px; }
+
+/* Screen 4: Insights */
+.week { display: flex; align-items: flex-end; gap: 9px; height: 120px; margin: 16px 0 6px; padding: 0 2px; }
+.day { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 5px; height: 100%; justify-content: flex-end; }
+.day .bar { width: 100%; border-radius: 8px 8px 4px 4px; }
+.day small { font-size: 11px; color: var(--ink2); }
+.legend { display: flex; gap: 14px; font-size: 11.5px; color: var(--ink2); margin-bottom: 12px; }
+.legend span { display: flex; align-items: center; gap: 5px; }
+.legend i { width: 9px; height: 9px; border-radius: 3px; display: block; }
+.insight { position: relative; border-radius: 22px; padding: 2px; background: var(--aura); }
+.insight-inner { background: var(--surface); border-radius: 20px; padding: 14px 14px 12px; }
+.insight-inner .who { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--ink2); font-weight: 500; }
+.orb { width: 18px; height: 18px; border-radius: 50%; background: var(--aura); flex: none; }
+.insight-inner h4 { font-size: 16px; font-weight: 700; margin-top: 8px; letter-spacing: -0.01em; line-height: 1.25; }
+.insight-inner p { font-size: 13px; color: var(--ink2); margin-top: 6px; line-height: 1.4; }
+.insight-actions { display: flex; gap: 8px; margin-top: 12px; }
+.insight-actions span { flex: 1; text-align: center; font-size: 12.5px; font-weight: 600; padding: 8px; border-radius: 11px; background: var(--fennel-soft); color: var(--fennel); }
+.insight-actions span:first-child { background: var(--fennel); color: #fff; }
+
+/* Screen 5: Ask */
+.ask-head { display: flex; align-items: center; gap: 10px; padding: 6px 0 12px; border-bottom: 1px solid var(--line); }
+.ask-head .orb { width: 34px; height: 34px; box-shadow: 0 0 18px rgba(181, 154, 230, .55); }
+.ask-head b { display: block; font-size: 15px; font-weight: 600; line-height: 1.2; }
+.ask-head small { font-size: 11.5px; color: var(--ink2); }
+.thread { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; }
+.msg { font-size: 13.5px; line-height: 1.42; padding: 10px 13px; border-radius: 18px; max-width: 88%; }
+.me { align-self: flex-end; background: var(--ink); color: #fff; border-bottom-right-radius: 6px; }
+.bot { align-self: flex-start; background: var(--mist); border-bottom-left-radius: 6px; }
+.bot .mini { display: flex; align-items: center; gap: 8px; margin-top: 9px; background: var(--surface); border-radius: 12px; padding: 7px 10px; font-size: 12.5px; }
+.bot .mini b { margin-left: auto; font-weight: 600; white-space: nowrap; }
+.source { align-self: flex-start; font-size: 11.5px; color: var(--ink2); padding-left: 4px; margin-top: -4px; }
+.composer { margin: 0 14px 10px; border: 1.5px solid var(--line); border-radius: 18px; padding: 10px 10px 10px 14px; display: flex; align-items: center; gap: 8px; font-size: 13.5px; color: var(--ink2); }
+.composer span { flex: 1; }
+.composer i { width: 30px; height: 30px; border-radius: 50%; background: var(--fennel); display: block; position: relative; }
+.composer i::after { content: ""; position: absolute; left: 10px; top: 9px; width: 8px; height: 8px; border-top: 2px solid #fff; border-right: 2px solid #fff; transform: rotate(-45deg); top: 12px; }
+
+footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink2); font-size: 14px; max-width: 760px; }
+footer a { color: var(--fennel); font-weight: 600; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .viewfinder::before { animation: none; } }
+@media (max-width: 700px) {
+	.page { padding: 36px 20px 48px; }
+	.screens { justify-content: center; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+	<header class="intro">
+		<h1>Fast Tract Diet, redesigned for how people eat today</h1>
+		<p>A concept for the next version of the app: the same FP scoring people trust, with a calmer look and AI that does the logging for you. Point the camera at a meal, ask a question in plain words, and let the app spot patterns between food and symptoms.</p>
+		<div class="scale"><span>Low FP</span><span class="bar" aria-hidden="true"></span><span>High FP</span></div>
+	</header>
+
+	<section class="screens">
+
+		<!-- Today -->
+		<figure>
+			<div class="phone"><div class="screen">
+				<div class="island"></div>
+				<div class="status"><span>9:41</span><span>100%</span></div>
+				<div class="content">
+					<p class="small">Good afternoon, Sam</p>
+					<h2 class="h2">Your gut today</h2>
+					<div class="ring-wrap">
+						<svg viewBox="0 0 168 168" aria-hidden="true">
+							<defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FBF9A"/><stop offset="1" stop-color="#E2B04A"/></linearGradient></defs>
+							<circle cx="84" cy="84" r="70" fill="none" stroke="#EAF0EE" stroke-width="14"/>
+							<circle cx="84" cy="84" r="70" fill="none" stroke="url(#g1)" stroke-width="14" stroke-linecap="round" stroke-dasharray="176 440"/>
+						</svg>
+						<div class="ring-center"><b>18 g</b><span>FP used of your 45 g goal</span></div>
+					</div>
+					<div class="meals">
+						<div class="meal"><span class="dot lo"></span><div><b>Breakfast</b><small>Eggs, spinach, sourdough</small></div><em>4 g</em></div>
+						<div class="meal"><span class="dot lo"></span><div><b>Lunch</b><small>Salmon, jasmine rice, broccoli</small></div><em>9 g</em></div>
+						<div class="meal"><span class="dot md"></span><div><b>Snack</b><small>Blueberries, almonds</small></div><em>5 g</em></div>
+					</div>
+					<div class="checkin"><p>How is your gut feeling this afternoon?</p><span>Check in</span></div>
+				</div>
+				<div class="tabbar"><div class="on"><i></i>Today</div><div><i></i>Scan</div><div><i></i>Foods</div><div><i></i>Insights</div><div><i></i>Ask</div></div>
+			</div></div>
+			<figcaption><strong>Today at a glance</strong><span>One ring shows how much of the daily FP goal is used, with every meal colored by its score.</span></figcaption>
+		</figure>
+
+		<!-- Scan -->
+		<figure>
+			<div class="phone"><div class="screen scan">
+				<div class="island"></div>
+				<div class="status"><span>9:41</span><span>100%</span></div>
+				<div class="viewfinder">
+					<div class="plate">
+						<span class="food f-salmon"></span><span class="food f-rice"></span><span class="food f-broc"></span>
+						<span class="tag t1"><span class="dot lo"></span>Salmon</span>
+						<span class="tag t2"><span class="dot lo"></span>Jasmine rice</span>
+						<span class="tag t3"><span class="dot md"></span>Broccoli</span>
+					</div>
+				</div>
+				<p class="scan-label">Hold steady while we read your plate</p>
+				<div class="sheet">
+					<h3>We spotted 3 foods</h3>
+					<div class="item"><span class="dot lo"></span><span class="name">Salmon <small>120 g</small></span><b>0 g</b></div>
+					<div class="item"><span class="dot lo"></span><span class="name">Jasmine rice <small>1 cup</small></span><b>6 g</b></div>
+					<div class="item"><span class="dot md"></span><span class="name">Broccoli <small>½ cup</small></span><b>3 g</b></div>
+					<div class="total"><span>Meal total</span><b>9 g FP</b></div>
+					<span class="btn">Add to lunch</span>
+				</div>
+			</div></div>
+			<figcaption><strong>Snap a meal</strong><span>The camera recognizes each food, estimates the portion and adds up the FP. People can adjust anything before saving.</span></figcaption>
+		</figure>
+
+		<!-- Foods -->
+		<figure>
+			<div class="phone"><div class="screen">
+				<div class="island"></div>
+				<div class="status"><span>9:41</span><span>100%</span></div>
+				<div class="content">
+					<h2 class="h2">Foods</h2>
+					<div class="search"><i></i><span>rice</span></div>
+					<div class="chips"><span class="chip on">All</span><span class="chip">Lowest FP first</span><span class="chip">My favorites</span></div>
+					<div class="food-row"><div class="top"><b>Jasmine rice</b><em>6 g</em></div><small>1 cup, cooked</small><div class="meter"><div class="lo" style="width:22%"></div></div></div>
+					<div class="food-row"><div class="top"><b>Rice noodles</b><em>8 g</em></div><small>1 cup, cooked</small><div class="meter"><div class="lo" style="width:30%"></div></div></div>
+					<div class="food-row"><div class="top"><b>Basmati rice</b><em>14 g</em></div><small>1 cup, cooked</small><div class="meter"><div class="md" style="width:52%"></div></div></div>
+					<div class="food-row"><div class="top"><b>Brown rice</b><em>19 g</em></div><small>1 cup, cooked</small><div class="meter"><div class="hi" style="width:70%"></div></div></div>
+					<div class="food-row"><div class="top"><b>Rice pudding</b><em>23 g</em></div><small>½ cup</small><div class="meter"><div class="hi" style="width:85%"></div></div></div>
+				</div>
+				<div class="tabbar"><div><i></i>Today</div><div><i></i>Scan</div><div class="on"><i></i>Foods</div><div><i></i>Insights</div><div><i></i>Ask</div></div>
+			</div></div>
+			<figcaption><strong>Look up any food</strong><span>Search the full FP food list and compare similar foods side by side, so the better swap is obvious.</span></figcaption>
+		</figure>
+
+		<!-- Insights -->
+		<figure>
+			<div class="phone"><div class="screen">
+				<div class="island"></div>
+				<div class="status"><span>9:41</span><span>100%</span></div>
+				<div class="content">
+					<p class="small">This week</p>
+					<h2 class="h2">Food and symptoms</h2>
+					<div class="week" aria-hidden="true">
+						<div class="day"><div class="bar lo" style="height:30%"></div><small>M</small></div>
+						<div class="day"><div class="bar hi" style="height:78%"></div><small>T</small></div>
+						<div class="day"><div class="bar lo" style="height:26%"></div><small>W</small></div>
+						<div class="day"><div class="bar md" style="height:50%"></div><small>T</small></div>
+						<div class="day"><div class="bar hi" style="height:84%"></div><small>F</small></div>
+						<div class="day"><div class="bar lo" style="height:22%"></div><small>S</small></div>
+						<div class="day"><div class="bar lo" style="height:34%"></div><small>S</small></div>
+					</div>
+					<div class="legend"><span><i class="lo"></i>Mild</span><span><i class="md"></i>Moderate</span><span><i class="hi"></i>Strong bloating</span></div>
+					<div class="insight"><div class="insight-inner">
+						<div class="who"><span class="orb"></span>Pattern spotted</div>
+						<h4>Bloating was stronger after high-FP dinners</h4>
+						<p>On 4 of the last 5 days you ate a dinner over 15 g FP, you logged strong bloating the next morning. Worth raising with your practitioner.</p>
+						<div class="insight-actions"><span>See those meals</span><span>Not useful</span></div>
+					</div></div>
+				</div>
+				<div class="tabbar"><div><i></i>Today</div><div><i></i>Scan</div><div><i></i>Foods</div><div class="on"><i></i>Insights</div><div><i></i>Ask</div></div>
+			</div></div>
+			<figcaption><strong>Spot patterns automatically</strong><span>Quick symptom check-ins are matched against meals, and the app points out possible links. It suggests, it doesn't diagnose.</span></figcaption>
+		</figure>
+
+		<!-- Ask -->
+		<figure>
+			<div class="phone"><div class="screen">
+				<div class="island"></div>
+				<div class="status"><span>9:41</span><span>100%</span></div>
+				<div class="content">
+					<div class="ask-head"><span class="orb"></span><div><b>Ask Fast Tract</b><small>Answers from the Fast Tract Diet guides</small></div></div>
+					<div class="thread">
+						<div class="msg me">I'm eating out tonight. Is pad thai a good choice?</div>
+						<div class="msg bot">It can work. Rice noodles are on the lower side, but sweet sauces add up. Ask for less sauce and you'll stay well inside today's goal.
+							<div class="mini"><span class="dot lo"></span>Pad thai, light sauce<b>12 g</b></div>
+						</div>
+						<div class="source">You have 27 g left today</div>
+						<div class="msg me">Add it to dinner</div>
+					</div>
+				</div>
+				<div class="composer"><span>Ask about any food or meal</span><i></i></div>
+				<div class="tabbar"><div><i></i>Today</div><div><i></i>Scan</div><div><i></i>Foods</div><div><i></i>Insights</div><div class="on"><i></i>Ask</div></div>
+			</div></div>
+			<figcaption><strong>Ask in plain words</strong><span>An assistant that answers from Dr. Norm's own material and knows what you've eaten today.</span></figcaption>
+		</figure>
+
+	</section>
+
+	<footer>
+		<p>Concept mockups by Furkan Vijapura for the Digestive Health Institute. Names, portions, FP values and goals shown here are placeholder data for illustration only, not nutrition advice. <a href="https://furkanvijapura.com">furkanvijapura.com</a></p>
+	</footer>
+
+</main>
+</body>
+</html>
